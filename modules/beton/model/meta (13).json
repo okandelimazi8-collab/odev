@@ -1,0 +1,121 @@
+{
+  "modul": "beton",
+  "baslik": "Beton Dayanımı Tahmini",
+  "gorev": "regresyon",
+  "hedef": "dayanim_MPa",
+  "birim": "MPa",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "cimento_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 121.1,
+      "max": 537.0,
+      "medyan": 308.8
+    },
+    {
+      "ad": "curuf_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 298.9,
+      "medyan": 64.6
+    },
+    {
+      "ad": "kul_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 198.0,
+      "medyan": 26.700000000000003
+    },
+    {
+      "ad": "su_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 125.6,
+      "max": 224.2,
+      "medyan": 172.6
+    },
+    {
+      "ad": "superakiskan_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.02,
+      "max": 19.91,
+      "medyan": 7.449999999999999
+    },
+    {
+      "ad": "iri_agrega_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 823.9,
+      "max": 1360.6,
+      "medyan": 1066.2
+    },
+    {
+      "ad": "ince_agrega_kg",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 459.5,
+      "max": 866.6,
+      "medyan": 642.05
+    },
+    {
+      "ad": "yas_gun",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 3.0,
+      "max": 365.0,
+      "medyan": 28.0
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 3.5879075447691338,
+    "rmse": 4.512829333128983,
+    "r2": 0.9331663558104
+  },
+  "taban": {
+    "mae": 14.581489999999999,
+    "rmse": 17.553486071994005,
+    "r2": -0.011169778324598534
+  },
+  "algoritma": "Gradient Boosting derinlik 2",
+  "parametreler": {
+    "alpha": 0.9,
+    "ccp_alpha": 0.0,
+    "criterion": "friedman_mse",
+    "init": null,
+    "learning_rate": 0.04,
+    "loss": "squared_error",
+    "max_depth": 2,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 500,
+    "n_iter_no_change": null,
+    "random_state": 42,
+    "subsample": 0.9,
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Egitim verisi disindaki karisimlarda tahmin hatasi artabilir.",
+    "Kur sicakligi ve agrega niteligindeki farklar sonucu etkileyebilir.",
+    "Model laboratuvar basinç deneylerinin yerine gecmez."
+  ],
+  "veri_ozeti": "2b172b909d6a4156cf6fe28b3f7a5dd5b7ad5a06dd8d83b0d16f19338d3fc435",
+  "paket_no": 2022232030,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-21"
+}
