@@ -1,0 +1,88 @@
+{
+  "modul": "sure",
+  "baslik": "Yapım Süresi Tahmini",
+  "gorev": "regresyon",
+  "hedef": "sure_ay",
+  "birim": "ay",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "alan_m2",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 300.0,
+      "max": 3489.0,
+      "medyan": 1908.5
+    },
+    {
+      "ad": "kat_sayisi",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2.0,
+      "max": 15.0,
+      "medyan": 8.0
+    },
+    {
+      "ad": "insaat_yili",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2015.0,
+      "max": 2024.0,
+      "medyan": 2019.5
+    },
+    {
+      "ad": "zemin_sinifi",
+      "tip": "kategori",
+      "secenekler": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "varsayilan": "A"
+    },
+    {
+      "ad": "sehir",
+      "tip": "kategori",
+      "secenekler": [
+        "Adana",
+        "Ankara",
+        "Antalya",
+        "Bursa",
+        "Konya",
+        "Mersin",
+        "İstanbul",
+        "İzmir"
+      ],
+      "varsayilan": "Bursa"
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 1.9757634581936079,
+    "rmse": 2.5555482358309094,
+    "r2": 0.8649746082762142
+  },
+  "taban": {
+    "mae": 5.7101,
+    "rmse": 6.9781509347928266,
+    "r2": -0.006764743372284832
+  },
+  "algoritma": "Ridge",
+  "parametreler": {
+    "alpha": 1.0,
+    "log_hedef": false
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Egitim araligi disindaki projelerde sure tahmini yanilabilir.",
+    "Hava kosullari, tedarik gecikmeleri ve is gucu yetersizligi sonucu etkileyebilir.",
+    "Model ayrintili is programi ve kritik yol analizinin yerine gecmez."
+  ],
+  "veri_ozeti": "06ba15391105817d4f730a46db0f6042afd40a72881c30df2cc6e24673464139",
+  "paket_no": 2022232030,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-21"
+}
