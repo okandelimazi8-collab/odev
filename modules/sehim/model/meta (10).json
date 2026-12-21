@@ -1,0 +1,102 @@
+{
+  "modul": "sehim",
+  "baslik": "Kiriş Sehim Tahmini",
+  "gorev": "regresyon",
+  "hedef": "sehim_mm",
+  "birim": "mm",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "malzeme",
+      "tip": "kategori",
+      "secenekler": [
+        "Ahşap",
+        "Beton",
+        "Çelik"
+      ],
+      "varsayilan": "Çelik"
+    },
+    {
+      "ad": "kesit_tipi",
+      "tip": "kategori",
+      "secenekler": [
+        "Dikdörtgen",
+        "HEA",
+        "IPE",
+        "T-Kesit"
+      ],
+      "varsayilan": "IPE"
+    },
+    {
+      "ad": "aciklik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 2.1,
+      "max": 12.0,
+      "medyan": 7.2
+    },
+    {
+      "ad": "yayili_yuk_kNm",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 5.1,
+      "max": 79.6,
+      "medyan": 42.05
+    },
+    {
+      "ad": "noktasal_yuk_kN",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 149.8,
+      "medyan": 56.7
+    },
+    {
+      "ad": "kesit_genislik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.1,
+      "max": 0.4,
+      "medyan": 0.23
+    },
+    {
+      "ad": "kesit_yukseklik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.2,
+      "max": 0.8,
+      "medyan": 0.54
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 1.303495367825125,
+    "rmse": 2.5151226722535007,
+    "r2": 0.9916713718988882
+  },
+  "taban": {
+    "mae": 19.833497703124998,
+    "rmse": 27.66563937194928,
+    "r2": -0.007712274850388168
+  },
+  "algoritma": "Logaritmik polinomlu Ridge",
+  "parametreler": {
+    "alpha": 0.7,
+    "log_girdi": true,
+    "polinom": true,
+    "polinom_derecesi": 2,
+    "log_hedef": true
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Egitim araligi disindaki aciklik, kesit ve yuklerde tahmin yanilabilir.",
+    "Mesnet kosullari, catlama ve uzun sureli deformasyonlar dogrudan modellenmemistir.",
+    "Model kesin mukavemet hesaplari ve yapisal guvenlik kontrollerinin yerine gecmez."
+  ],
+  "veri_ozeti": "1d8e1576b8a1523cbd046f46e750912ab0dcef41ba14d4e868d3748e09702186",
+  "paket_no": 2022232030,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-21"
+}
